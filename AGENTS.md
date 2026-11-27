@@ -44,24 +44,24 @@ python3 src/metaos/metaos.py interactive
 
 | 模块 | 文件 | 行数 | 职责 |
 |------|------|------|------|
-| CLI | `cli/__init__.py` | 355 | 子命令 (见 project-registry.yaml: metaos) + REPL 交互 |
-| MCP | `mcp_server.py` | 479 | MCP tools (见 project-registry.yaml: metaos), stdio JSON-RPC |
-| SEngine | `core/engine.py` | 515 | 六步编排核心 |
-| Workflow | `core/workflow.py` | 297 | DAG 执行 + 重试 + 超时 |
-| Workflow Planner | `core/workflow_planner.py` | 221 | LLM + 模式库双路规划 |
-| Workflow Store | `core/workflow_store.py` | 114 | SQLite 持久化 + 断点续跑 |
-| Gate | `core/gate.py` | 73 | 决策门控 (外部规则) |
-| Router | `core/router.py` | 38 | 任务→模型路由 |
-| Immune | `core/immune.py` | 290 | 免疫监控 (提醒/冻结/熔断) |
-| Deadlock Detector | `deadlock_detector.py` | 363 | 死锁检测 |
-| L2 Controller | `l2_controller.py` | 317 | PID 控制器 |
-| Types | `core/types.py` | 298 | DecisionLevel/ImmuneLevel/TaskType |
-| M Layer | `layers/m_layer.py` | 458 | LLM 适配 (Ollama/OpenAI/Mock) |
-| D Layer | `layers/d_layer.py` | 434 | 数字资产 (SQLite + FS) |
-| A2A | `a2a/task_manager.py` | 249 | Agent-to-Agent 协议 |
-| Cognitive Framework | `core/cognitive_framework.py` | 63 | 动态加载认知 persona |
-| Governance | `layers/governance.py` | 292 | 元治理 |
-| Community | `layers/community.py` | 344 | 群体场景 |
+| CLI | `src/metaos/cli/__init__.py` | 355 | 子命令 (见 project-registry.yaml: metaos) + REPL 交互 |
+| MCP | `src/metaos/mcp_server.py` | 479 | MCP tools (见 project-registry.yaml: metaos), stdio JSON-RPC |
+| SEngine | `src/metaos/core/engine.py` | 515 | 六步编排核心 |
+| Workflow | `src/metaos/core/workflow.py` | 297 | DAG 执行 + 重试 + 超时 |
+| Workflow Planner | `src/metaos/core/workflow_planner.py` | 221 | LLM + 模式库双路规划 |
+| Workflow Store | `src/metaos/core/workflow_store.py` | 114 | SQLite 持久化 + 断点续跑 |
+| Gate | `src/metaos/core/gate.py` | 73 | 决策门控 (外部规则) |
+| Router | `src/metaos/core/router.py` | 38 | 任务→模型路由 |
+| Immune | `src/metaos/core/immune.py` | 290 | 免疫监控 (提醒/冻结/熔断) |
+| Deadlock Detector | `src/metaos/deadlock_detector.py` | 363 | 死锁检测 |
+| L2 Controller | `src/metaos/l2_controller.py` | 317 | PID 控制器 |
+| Types | `src/metaos/core/types.py` | 298 | DecisionLevel/ImmuneLevel/TaskType |
+| M Layer | `src/metaos/layers/m_layer.py` | 458 | LLM 适配 (Ollama/OpenAI/Mock) |
+| D Layer | `src/metaos/layers/d_layer.py` | 434 | 数字资产 (SQLite + FS) |
+| A2A | `src/metaos/a2a/task_manager.py` | 249 | Agent-to-Agent 协议 |
+| Cognitive Framework | `src/metaos/core/cognitive_framework.py` | 63 | 动态加载认知 persona |
+| Governance | `src/metaos/layers/governance.py` | 292 | 元治理 |
+| Community | `src/metaos/layers/community.py` | 344 | 群体场景 |
 | Scenarios | `scenarios/` | 901 | 8 个白盒验证场景 |
 
 ### 数据流

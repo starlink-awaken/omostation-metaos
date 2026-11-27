@@ -9,7 +9,7 @@ status: active
 
 # MetaOS Architecture
 
-> Architecture overview for **MetaOS**. For the full workspace architecture, see [`../../ARCHITECTURE.md`](../../ARCHITECTURE.md).
+> Architecture overview for **MetaOS**. For the full workspace architecture, see [`../../../ARCHITECTURE.md`](../../../ARCHITECTURE.md).
 
 ## Responsibilities
 
