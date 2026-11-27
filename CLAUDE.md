@@ -109,7 +109,7 @@ metaos-mcp
 
 ## GPTCHAS
 
-1. **规则外部化** — 门控规则在 `config/decision_matrix.json`，路由规则在 `config/task_routes.json`，支持热重载
+1. **规则外部化** — 门控规则在 `src/metaos/config/decision_matrix.json`，路由规则在 `src/metaos/config/task_routes.json`，支持热重载
 2. **Python 3.13+** — 与 kairon 同级要求
 3. **hatchling 构建** — 与 kairon/agora 一致，与 runtime 的 setuptools 不同
 4. **Workflow 断点续跑** — workflow_store.py 用 SQLite 持久化状态，中断后可恢复
