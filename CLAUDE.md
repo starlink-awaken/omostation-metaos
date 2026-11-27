@@ -40,19 +40,19 @@ metaos 是 eCOS v6 5+4+1+1 架构的 L2 引擎面一员。2026-06-06 从 `projec
 
 | 层 | 模块 | 文件 | 职责 |
 |----|------|------|------|
-| **入口** | CLI | `cli/__init__.py` | 子命令 (见 project-registry.yaml: metaos) + REPL |
-| | MCP | `mcp_server.py` | MCP tools (见 project-registry.yaml: metaos), stdio |
-| **编排** | SEngine | `core/engine.py` | 核心编排 (515 行) |
-| | Workflow | `core/workflow.py` | DAG 执行引擎 |
-| | Planner | `core/workflow_planner.py` | LLM + 模式库双路规划 |
-| **门控** | Gate | `core/gate.py` | 决策门控 (外部规则) |
-| | Router | `core/router.py` | 路由决策 (外部规则) |
-| **免疫** | Immune | `core/immune.py` | 提醒/冻结/熔断 + 语义噪声 |
-| | Deadlock | `deadlock_detector.py` | 死锁检测 |
-| | L2 Controller | `l2_controller.py` | L2 PID 控制器 |
-| **执行** | M Layer | `layers/m_layer.py` | LLM 适配 (Ollama/OpenAI/Mock) |
-| | D Layer | `layers/d_layer.py` | 数字资产存储 (SQLite + FS) |
-| | A2A | `a2a/task_manager.py` | Agent-to-Agent 协议 |
+| **入口** | CLI | `src/metaos/cli/__init__.py` | 子命令 (见 project-registry.yaml: metaos) + REPL |
+| | MCP | `src/metaos/mcp_server.py` | MCP tools (见 project-registry.yaml: metaos), stdio |
+| **编排** | SEngine | `src/metaos/core/engine.py` | 核心编排 (515 行) |
+| | Workflow | `src/metaos/core/workflow.py` | DAG 执行引擎 |
+| | Planner | `src/metaos/core/workflow_planner.py` | LLM + 模式库双路规划 |
+| **门控** | Gate | `src/metaos/core/gate.py` | 决策门控 (外部规则) |
+| | Router | `src/metaos/core/router.py` | 路由决策 (外部规则) |
+| **免疫** | Immune | `src/metaos/core/immune.py` | 提醒/冻结/熔断 + 语义噪声 |
+| | Deadlock | `src/metaos/deadlock_detector.py` | 死锁检测 |
+| | L2 Controller | `src/metaos/l2_controller.py` | L2 PID 控制器 |
+| **执行** | M Layer | `src/metaos/layers/m_layer.py` | LLM 适配 (Ollama/OpenAI/Mock) |
+| | D Layer | `src/metaos/layers/d_layer.py` | 数字资产存储 (SQLite + FS) |
+| | A2A | `src/metaos/a2a/task_manager.py` | Agent-to-Agent 协议 |
 | **场景** | Scenarios | `scenarios/` | 8 个白盒场景测试 |
 
 ---
