@@ -4,6 +4,9 @@ name: metaos-audit-baseline-monthly
 # 目标: 跑 tools/audit.sh 检查 metaos.audit + D Layer + A2A 迁移状态
 # 触发: 每月 1 号 01:30 UTC
 
+permissions:
+  contents: read
+
 on:
   schedule:
     - cron: "30 1 1 * *"
