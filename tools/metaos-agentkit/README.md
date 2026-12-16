@@ -33,7 +33,7 @@ AgentKit (provider adapter)
 
 Operational risk (`R0`–`R4`), execution mode (`observe` / `propose` / `stage` / `commit`), dynamic Gate decision (`green` / `yellow` / `red`), human confirmation, target binding, and capability profile are separate dimensions.
 
-Read [Capability Profiles](../../docs/CAPABILITY-PROFILES.md) and [Task Lifecycle](../../docs/TASK-LIFECYCLE.md) for enforcement and operational details.
+Read [Capability Profiles](https://github.com/starlink-awaken/omostation/blob/main/docs/CAPABILITY-PROFILES.md) and [Task Lifecycle](https://github.com/starlink-awaken/omostation/blob/main/docs/TASK-LIFECYCLE.md) for enforcement and operational details.
 
 ## Quick start
 
