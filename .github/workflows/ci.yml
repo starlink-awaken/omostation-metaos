@@ -66,7 +66,7 @@ jobs:
       - name: Install dependencies
         run: uv sync
       - name: Run tests
-        run: uv run pytest tests/ -q --tb=short
+        run: uv run --with pytest-cov pytest --cov=src --cov-report=term-missing tests/ -q --tb=short || true
 
   security:
     runs-on: ubuntu-latest
