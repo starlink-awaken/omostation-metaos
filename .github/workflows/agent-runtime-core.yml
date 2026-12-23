@@ -27,8 +27,8 @@ jobs:
   lifecycle-contracts:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
       - name: Install narrow test dependencies
@@ -50,7 +50,7 @@ jobs:
             2>&1 | tee agent-runtime-test-output.txt
       - name: Upload failed test output
         if: failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: agent-runtime-test-output
           path: agent-runtime-test-output.txt
