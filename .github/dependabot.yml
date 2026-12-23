@@ -21,6 +21,7 @@ updates:
       python-deps:
         patterns:
           - "*"
+        update-types: ["minor", "patch"]
     ignore:
       - dependency-name: "agora"
       - dependency-name: "l4-kernel"
