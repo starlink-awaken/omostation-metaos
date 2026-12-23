@@ -117,6 +117,8 @@ uv run pytest tests/integration/test_chaos_workflow.py -v
 
 ## Gotchas
 
+- Dependabot 语言依赖分组仅含 minor/patch（`update-types`），跨大版本单独开 PR；`groups` 配 `patterns: ["*"]` 会绕过 `ignore` 的 semver-major 限制。
+
 1. **Python 3.13+** — 与 kairon 同级，非 runtime 的 3.10+
 2. **双 CLI 入口** — `metaos.py`(独立) 和 `metaos_main.py`(pip)，功能等价，修改需同步
 3. **规则外部化** — 门控/路由规则在 `config/` 目录，不要在代码中硬编码
