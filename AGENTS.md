@@ -2,7 +2,7 @@
 type: ssot
 owner: governance-team
 last_updated: 2026-09-03
-last-reviewed: 2026-09-18
+last-reviewed: 2026-12-23
 
 lifecycle: entry
 status: active
@@ -123,6 +123,7 @@ uv run pytest tests/integration/test_chaos_workflow.py -v
 4. **认知框架路径** — 从 L0 `ecos/src/ecos/ssot/mof/m1/cognitive_framework/` 动态加载
 5. **Workflow 状态在 SQLite** — `workflow_store.py`，断点续跑依赖此文件
 6. **Ollama 后端需本地实例** — M 层测试中 MockBackend 用于降级场景
+7. **依赖锁文件入库** — `uv.lock` 跟踪在版本控制中，变更依赖后须一并提交；`.github/dependabot.yml` 已忽略兄弟子模块 `path` 源
 
 
 ## Bus foundation (跨仓依赖)
