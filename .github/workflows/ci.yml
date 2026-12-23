@@ -13,7 +13,7 @@ jobs:
   lint:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Checkout sibling repos (../agora, ../l4-kernel, ../bus-foundation)
         # metaos pyproject 用 [tool.uv.sources] path 依赖兄弟仓库 (agora/bus-foundation 为 private,
         # 需 OMOSTATION_BOT_TOKEN), clone 到  上级目录
@@ -27,7 +27,7 @@ jobs:
               git clone --depth 1 "https://github.com/starlink-awaken/omostation-$repo" ../$repo
             fi
           done
-      - uses: astral-sh/setup-uv@v5
+      - uses: astral-sh/setup-uv@v7
         with:
           enable-cache: true
           cache-dependency-glob: "uv.lock"
@@ -44,7 +44,7 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Checkout sibling repos (../agora, ../l4-kernel, ../bus-foundation)
         # metaos pyproject 用 [tool.uv.sources] path 依赖兄弟仓库 (agora/bus-foundation 为 private,
         # 需 OMOSTATION_BOT_TOKEN), clone 到  上级目录
@@ -58,7 +58,7 @@ jobs:
               git clone --depth 1 "https://github.com/starlink-awaken/omostation-$repo" ../$repo
             fi
           done
-      - uses: astral-sh/setup-uv@v5
+      - uses: astral-sh/setup-uv@v7
         with:
           enable-cache: true
           cache-dependency-glob: "uv.lock"
@@ -71,10 +71,10 @@ jobs:
   security:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Install uv
-        uses: astral-sh/setup-uv@v5
+        uses: astral-sh/setup-uv@v7
 
       - name: Security scan (bandit)
         run: uvx bandit -r src -q || true
